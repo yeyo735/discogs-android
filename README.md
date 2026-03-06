@@ -1,2 +1,1 @@
-# discogs-android
-# discogs-android
+# Discogs Android Application
